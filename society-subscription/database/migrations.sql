@@ -1,0 +1,8 @@
+ALTER TABLE users ADD CONSTRAINT uq_users_flat UNIQUE (flat_id);
+
+CREATE TABLE IF NOT EXISTS notification_tokens (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER REFERENCES users(id),
+  token TEXT UNIQUE NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

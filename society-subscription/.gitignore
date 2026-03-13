@@ -1,0 +1,30 @@
+# Node
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+
+# Coverage / cache
+coverage/
+.cache/
+
+# Firebase generated
+frontend/public/firebase-messaging-sw.js
+
+# Misc
+*.log
